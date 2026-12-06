@@ -1,2 +1,4 @@
 User-agent: *
+Disallow: /ig/
 Allow: /
+Sitemap: https://mnt525.github.io/kimochi-lab/sitemap.xml
